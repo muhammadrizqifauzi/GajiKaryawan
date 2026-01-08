@@ -1,0 +1,2 @@
+# GajiKaryawan
+web
